@@ -1,0 +1,14 @@
+C:\Users\luka\source\repos\MonResteau\Metiers\bin\Debug\net9.0\Metiers.deps.json
+C:\Users\luka\source\repos\MonResteau\Metiers\bin\Debug\net9.0\Metiers.runtimeconfig.json
+C:\Users\luka\source\repos\MonResteau\Metiers\bin\Debug\net9.0\Metiers.dll
+C:\Users\luka\source\repos\MonResteau\Metiers\bin\Debug\net9.0\Metiers.pdb
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\Metiers.csproj.AssemblyReference.cache
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\Metiers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\Metiers.AssemblyInfoInputs.cache
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\Metiers.AssemblyInfo.cs
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\Metiers.csproj.CoreCompileInputs.cache
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\Metiers.dll
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\refint\Metiers.dll
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\Metiers.pdb
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\Metiers.genruntimeconfig.cache
+C:\Users\luka\source\repos\MonResteau\Metiers\obj\Debug\net9.0\ref\Metiers.dll
